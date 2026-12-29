@@ -4,6 +4,10 @@ A dark Omarchy theme. Indigo glass, one hot magenta and one electric cyan.
 
 ![A cream robot kneels to water a plant, two laughing faces glowing magenta in its helmet, with a small Terminal Delight window, the palette card and a system monitor in indigo and magenta](preview.png)
 
+![Planets turn outside the window while the robot tends its plant](https://raw.githubusercontent.com/parker-brown-family/omarchy-bright-future-ii-theme/cbd9de825d24de997c8b489fe248642fa3c4f6a7/film-1.webp)
+
+The gardener opens with this film: the planets turn outside the window.
+
 ## Install
 
 ```
