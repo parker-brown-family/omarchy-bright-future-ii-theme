@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Indigo glass, one hot magenta and one electric cyan.
 
-![A cream robot kneels to water a plant, two laughing faces glowing magenta in its helmet, with the palette card and a small system monitor in indigo and magenta](preview.png)
+![A cream robot kneels to water a plant, two laughing faces glowing magenta in its helmet, with a small Terminal Delight window, the palette card and a system monitor in indigo and magenta](preview.png)
 
 ## Install
 
