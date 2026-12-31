@@ -1,38 +1,38 @@
-# Bright Future II: Indigo glass, one hot magenta and one electric cyan.
+# Bright Future II: indigo light on violet night, porcelain text, and the magenta of the face behind the glass.
 mode = "dark"
 
-accent    = "#ff4fd1"   # Signal (accent A) — the active colour
-selection = "#221f4e"   # Material raise
-muted     = "#414780"   # Material line / muted mid
+accent    = "#8b98ff"   # Signal (accent A) — the active colour
+selection = "#33307a"   # Material raise
+muted     = "#6a6fae"   # Material line / muted mid
 
-background         = "#131637"   # Ground — indigo glass (L* ~9, chroma you can feel)
-dark_background    = "#0b0c19"
-darker_background  = "#04040b"   # void — gaps and wallpaper live down here
-lighter_background = "#1e2350"
+background         = "#16142f"   # Ground — indigo glass (L* ~9, chroma you can feel)
+dark_background    = "#0f0d22"
+darker_background  = "#080714"   # void — gaps and wallpaper live down here
+lighter_background = "#232048"
 
-foreground        = "#d9cfe8"   # lavender-warm body text — advances off the cool glass
-dark_foreground   = "#6b74a8"   # dim stays cool: distance is cold, proximity is warm
-light_foreground  = "#e6dcf0"
-bright_foreground = "#fbf0fb"   # pink-white — the same sun as the wallpapers' core
+foreground        = "#ece4d3"   # lavender-warm body text — advances off the cool glass
+dark_foreground   = "#8a86b8"   # dim stays cool: distance is cold, proximity is warm
+light_foreground  = "#f3ecdd"
+bright_foreground = "#fffaf0"   # pink-white — the same sun as the wallpapers' core
 
-red     = "#ef637e"
-yellow  = "#e8c77a"
-orange  = "#e99a70"
-green   = "#55cfa2"
-cyan    = "#38d2f5"   # Depth (accent B) family
-blue    = "#738ee8"
-magenta = "#ff4fd1"   # = accent A
-brown   = "#7d4b66"   # muted mauve — dust / dormant, not literal brown
+red     = "#f2708a"
+yellow  = "#ecd08c"
+orange  = "#eba47c"
+green   = "#7fd3ae"
+cyan    = "#8fe0e4"   # Depth (accent B) family
+blue    = "#8b98ff"
+magenta = "#ee6fd0"   # = accent A
+brown   = "#a08a78"   # muted mauve — dust / dormant, not literal brown
 
-bright_red     = "#ff8aa4"
-bright_yellow  = "#f6dda2"
-bright_green   = "#7ae3bd"
-bright_cyan    = "#7deeff"
-bright_blue    = "#9badf5"
-bright_magenta = "#ff8ae2"
+bright_red     = "#ff93a8"
+bright_yellow  = "#f8e2ae"
+bright_green   = "#a3e6c8"
+bright_cyan    = "#b4f0f2"
+bright_blue    = "#adb6ff"
+bright_magenta = "#ff97e0"
 
-hyprland_active_border   = "#ff4fd1 #45e5ff 45deg"
-hyprland_inactive_border = "rgba(221f4eaa)"
+hyprland_active_border   = "#8b98ff #ee6fd0 45deg"
+hyprland_inactive_border = "rgba(33307aaa)"
 
-selection_foreground = "#fbf0fb"
-selection_background = "#2a2d63"
+selection_foreground = "#fffaf0"
+selection_background = "#3a3788"
